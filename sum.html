@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee World</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .whole-div { background-color: #6f4e37; color: white; padding: 10px 0; }
+    .home-down { background: url('coffee-bg.jpeg') center/cover no-repeat; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="whole-div sticky-top">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+        <div class="col-md-4">
+          <h1 class="mb-0">Coffee World</h1>
+        </div>
+        <div class="col-md-8 text-end">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item"><a class="text-decoration-none text-white" href="#">Home</a></li>
+            <li class="list-inline-item"><a class="text-decoration-none text-white" href="#categories">Categories</a></li>
+            <li class="list-inline-item"><a class="text-decoration-none text-white" href="#aboutus">About Us</a></li>
+            <li class="list-inline-item"><a class="text-decoration-none text-white" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="home-down position-relative w-100 vh-100 d-flex flex-column justify-content-center align-items-center">
+    <h2 class="text-white fs-1">Coffee World</h2>
+    <p class="text-white" id="throught">Your Daily Coffee Companion</p>
+  </div>
+
+  <!-- COFFEE CARDS SECTION -->
+  <div class="container my-5" id="categories">
+    <div class="row">
+      <!-- All 12 coffee cards -->
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="espresso.jpeg" class="card-img-top" alt="Espresso">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Espresso</h5>
+            <p class="card-text">Strong, concentrated coffee made from finely ground beans. Rich flavor with a creamy crema on top.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Espresso">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="americano.jpeg" class="card-img-top" alt="Americano">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Americano</h5>
+            <p class="card-text">Espresso mixed with hot water for a lighter taste. Smooth and similar to regular coffee.</p>
+c          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Cappuccino.jpeg" class="card-img-top" alt="Cappuccino">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cappuccino</h5>
+            <p class="card-text">Equal parts espresso, steamed milk, and foam. Creamy and well balanced.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Cappuccino">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Latte.jpeg" class="card-img-top" alt="Latte">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Latte</h5>
+            <p class="card-text">Espresso with plenty of steamed milk. Smooth, mild, and creamy.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Latte">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Flat White.jpeg" class="card-img-top" alt="Flat White">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Flat White</h5>
+            <p class="card-text">Espresso topped with velvety steamed milk. Stronger coffee taste.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Flat White">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Mocha.jpeg" class="card-img-top" alt="Mocha">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Mocha</h5>
+            <p class="card-text">Espresso mixed with chocolate and milk. Sweet and rich flavor.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Mocha">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Macchiato.jpeg" class="card-img-top" alt="Macchiato">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Macchiato</h5>
+            <p class="card-text">Espresso with a touch of milk foam. Bold and intense.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Macchiato">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Cold Brew.jpeg" class="card-img-top" alt="Cold Brew">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cold Brew</h5>
+            <p class="card-text">Slowly brewed with cold water. Smooth and less acidic.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Cold Brew">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Iced.jpeg" class="card-img-top" alt="Iced Coffee">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Iced Coffee</h5>
+            <p class="card-text">Hot brewed coffee served over ice. Cool and refreshing.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Iced Coffee">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="French Press.jpeg" class="card-img-top" alt="French Press">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">French Press</h5>
+            <p class="card-text">Coffee steeped in hot water. Full-bodied and rich.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="French Press">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Turkish Coffee.jpeg" class="card-img-top" alt="Turkish Coffee">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Turkish Coffee</h5>
+            <p class="card-text">Finely ground coffee boiled with water. Strong and thick.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Turkish Coffee">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card h-100">
+          <img src="Filter Coffee.jpeg" class="card-img-top" alt="Filter Coffee">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Filter Coffee</h5>
+            <p class="card-text">Coffee brewed by filtering hot water. Light and aromatic.</p>
+            <button class="btn btn-primary mt-auto order-btn" data-coffee="Filter Coffee">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ORDER MODAL -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="orderModalLabel">Place Your Order</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="coffeeOrderForm">
+            <div class="mb-3">
+              <label for="customerName" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="customerName" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label for="coffeeName" class="form-label">Coffee Name</label>
+              <input type="text" class="form-control" id="coffeeName" readonly>
+            </div>
+            <div class="mb-3">
+              <label for="quantity" class="form-label">Quantity</label>
+              <input type="number" class="form-control" id="quantity" value="1" min="1" required>
+            </div>
+            <div class="mb-3">
+              <label for="rate" class="form-label">Rate per Cup ($)</label>
+              <input type="number" class="form-control" id="rate" value="5" min="1" required>
+            </div>
+            <div class="mb-3">
+              <label for="total" class="form-label">Total ($)</label>
+              <input type="text" class="form-control" id="total" readonly>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Place Order</button>
+          </form>
+          <div id="confirmation" class="text-success mt-2 text-center"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-4 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>Coffee World</h5>
+          <p class="small">Your daily coffee companion. Fresh brews, rich flavors, cozy moments.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#categories" class="text-white text-decoration-none">Categories</a></li>
+            <li><a href="#aboutus" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Follow Us</h5>
+          <div class="d-flex gap-3 fs-4">
+            <a href="#" target="_blank" class="text-white"><i class="bi bi-instagram"></i></a>
+            <a href="#" target="_blank" class="text-white"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" target="_blank" class="text-white"><i class="bi bi-facebook"></i></a>
+            <a href="#" target="_blank" class="text-white"><i class="bi bi-whatsapp"></i></a>
+          </div>
+          <p class="small mt-2">Connect with us anytime ☕</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <div class="text-center small">© 2025 Coffee World. All Rights Reserved. <br>Made with ❤️ & coffee.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const orderModal = new bootstrap.Modal(document.getElementById('orderModal'));
+    const coffeeNameInput = document.getElementById('coffeeName');
+    const quantityInput = document.getElementById('quantity');
+    const rateInput = document.getElementById('rate');
+    const totalInput = document.getElementById('total');
+    const form = document.getElementById('coffeeOrderForm');
+    const confirmation = document.getElementById('confirmation');
+
+    document.querySelectorAll('.order-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        coffeeNameInput.value = button.dataset.coffee;
+        quantityInput.value = 1;
+        rateInput.value = 5;
+        totalInput.value = 5;
+        confirmation.innerText = '';
+        orderModal.show();
+      });
+    });
+
+    function calculateTotal() {
+      const quantity = parseInt(quantityInput.value) || 1;
+      const rate = parseFloat(rateInput.value) || 5;
+      totalInput.value = (quantity * rate).toFixed(2);
+    }
+
+    quantityInput.addEventListener('input', calculateTotal);
+    rateInput.addEventListener('input', calculateTotal);
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      confirmation.innerText = `Order placed! ${quantityInput.value} cup(s) of ${coffeeNameInput.value} for $${totalInput.value}`;
+      form.reset();
+      coffeeNameInput.value = '';
+      totalInput.value = '';
+    });
+  </script>
+</body>
+</html>
